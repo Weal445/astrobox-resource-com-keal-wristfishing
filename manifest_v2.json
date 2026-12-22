@@ -3,20 +3,16 @@
     "id": "com.keal.wristfishing",
     "restype": "quick_app",
     "name": "腕上钓鱼",
-    "description": "腕上也能模拟钓鱼佬\n像素风格的钓鱼小游戏\n内置鱼种类50 地图8张 鱼竿4种\n多元化钓鱼 体验不同鱼竿\n\n快速连点收杆 不够快它就跑了！\n咬钩时 快速收杆 快速连按\n内有海洋垃圾/靴子等道具等你发现\n\n完整的段位系统 任务系统\n恶魔挑战等你来完成\n50条鱼的图鉴 你能全部解锁吗？\n\n【腕上钓鱼】",
+    "description": "更新：\n增加3把鱼竿皮肤\n鱼竿最高更新到15级\n更新图标\n鱼线下垂更加自然\n修复：\n恶魔挑战太快\n球杆不同皮肤 仅有颜色变换的问题\n\n腕上也能模拟钓鱼佬\n像素风格的钓鱼小游戏\n内置鱼种类50 地图8张 鱼竿4种\n多元化钓鱼 体验不同鱼竿\n\n快速连点收杆 不够快它就跑了！\n咬钩时 快速收杆 快速连按\n内有海洋垃圾/靴子等道具等你发现\n\n完整的段位系统 任务系统\n恶魔挑战等你来完成\n50条鱼的图鉴 你能全部解锁吗？\n\n【腕上钓鱼】",
     "preview": [
-      "media/14009.png",
-      "media/14006.png",
-      "media/14008.png",
-      "media/14012.png",
-      "media/14011.png",
-      "media/14010.png",
-      "media/14019.png",
-      "media/14020.png",
-      "media/14021.png"
+      "media/15312.png",
+      "media/15314.png",
+      "media/15313.png",
+      "media/14021.png",
+      "media/14020.png"
     ],
-    "icon": "media/14018.png",
-    "cover": "media/14027.png",
+    "icon": "media/15303.png",
+    "cover": "media/15310.png",
     "author": [
       {
         "name": "Keal",
@@ -26,61 +22,61 @@
   },
   "links": [
     {
-      "title": "前往获取激活码",
+      "title": "获取激活码",
       "url": "https://kealnb.cc",
       "icon": "link"
     }
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.2.3",
-      "file_name": "downloads/钓鱼-方屏 (1).rpk",
-      "versionCode": 8
+      "version": "1.3.3",
+      "file_name": "downloads/腕上钓鱼-方屏-1.3.3.rpk",
+      "versionCode": 13
     },
     "xmrw5xring": {
-      "version": "1.2.3",
-      "file_name": "downloads/钓鱼-方屏 (1).rpk",
-      "versionCode": 8
+      "version": "1.3.3",
+      "file_name": "downloads/腕上钓鱼-方屏-1.3.3.rpk",
+      "versionCode": 13
     },
     "xmrw6": {
-      "version": "1.2.3",
-      "file_name": "downloads/钓鱼-方屏 (1).rpk",
-      "versionCode": 8
-    },
-    "xmb10p": {
-      "version": "1.2.3",
-      "file_name": "downloads/钓鱼-方屏 (1).rpk",
-      "versionCode": 8
+      "version": "1.3.3",
+      "file_name": "downloads/腕上钓鱼-方屏-1.3.3.rpk",
+      "versionCode": 13
     },
     "xmb9p": {
-      "version": "1.2.3",
-      "file_name": "downloads/钓鱼-方屏 (1).rpk",
-      "versionCode": 8
+      "version": "1.3.3",
+      "file_name": "downloads/腕上钓鱼-方屏-1.3.3.rpk",
+      "versionCode": 13
+    },
+    "xmb10p": {
+      "version": "1.3.3",
+      "file_name": "downloads/腕上钓鱼-方屏-1.3.3.rpk",
+      "versionCode": 13
     },
     "xmb10": {
-      "version": "1.2.3",
-      "file_name": "downloads/钓鱼-胶囊屏 (1).rpk",
-      "versionCode": 8
+      "version": "1.3.3",
+      "file_name": "downloads/腕上钓鱼-胶囊屏-1.3.3.rpk",
+      "versionCode": 13
     },
     "xmb10nfc": {
-      "version": "1.2.3",
-      "file_name": "downloads/钓鱼-胶囊屏 (1).rpk",
-      "versionCode": 8
+      "version": "1.3.3",
+      "file_name": "downloads/腕上钓鱼-胶囊屏-1.3.3.rpk",
+      "versionCode": 13
     },
     "xmb11": {
-      "version": "1.2.3",
-      "file_name": "downloads/钓鱼-胶囊屏 (1).rpk",
-      "versionCode": 8
+      "version": "1.3.3",
+      "file_name": "downloads/腕上钓鱼-胶囊屏-1.3.3.rpk",
+      "versionCode": 13
     },
     "xmb11nfc": {
-      "version": "1.2.3",
-      "file_name": "downloads/钓鱼-胶囊屏 (1).rpk",
-      "versionCode": 8
+      "version": "1.3.3",
+      "file_name": "downloads/腕上钓鱼-胶囊屏-1.3.3.rpk",
+      "versionCode": 13
     },
     "xmb9": {
-      "version": "1.2.3",
-      "file_name": "downloads/钓鱼-胶囊屏 (1).rpk",
-      "versionCode": 8
+      "version": "1.3.3",
+      "file_name": "downloads/腕上钓鱼-胶囊屏-1.3.3.rpk",
+      "versionCode": 13
     }
   },
   "ext": {}
